@@ -58,6 +58,26 @@ function controlMovieData() {
             </div>
         `
         movieList[0].append(li)
+    })
+
+    movies.forEach((movie, index) => {
+        const li = document.createElement("li")
+        li.innerHTML = `
+            <div class="movie-top">
+                <div class="movie-index">${index + 1}</div>
+                <div class="movie-title">${movie.title}</div>
+            </div>
+            <div class="movie-center">
+                <img src="${movie.img}" alt="">
+            </div>
+            <div class="movie-bottom">
+                <div class="movie-price">₩${movie.price.toLocaleString()}</div>
+                <div class="flex-group">
+                    <div class="movie-add"><img src="img/icon/plus.svg" alt=""></div>
+                    <div class="movie-detail"><img src="img/icon/detail.svg" alt=""></div>
+                </div>
+            </div>
+        `
         movieList[1].append(li)
     })
 }
