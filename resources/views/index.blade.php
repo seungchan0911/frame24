@@ -6,7 +6,7 @@
         <div class="content">best films</div>
     </div>
     <ul class="movie-list">
-        @foreach ($movies->take(6) as $movie)
+        {{-- @foreach ($movies->take(6) as $movie)
         <li>
             <div class="movie-top">
                 <div class="movie-index">{{ $movie->id }}</div>
@@ -23,7 +23,7 @@
                 </div>
             </div>
         </li>
-        @endforeach
+        @endforeach --}}
     </ul>
 </section>
 <div class="separate-void">
@@ -71,7 +71,7 @@
         <div class="content">new films</div>
     </div>
     <ul class="movie-list">
-        @foreach ($movies->take(6) as $movie)
+        {{-- @foreach ($movies->take(6) as $movie)
         <li>
             <div class="movie-top">
                 <div class="movie-index">{{ $movie->id }}</div>
@@ -88,7 +88,7 @@
                 </div>
             </div>
         </li>
-        @endforeach
+        @endforeach --}}
     </ul>
 </section>
 @endsection
